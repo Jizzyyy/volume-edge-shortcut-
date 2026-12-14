@@ -19,7 +19,7 @@ Unduh APK versi terbaru langsung dari halaman **GitHub Releases**:
 
 ## Why I Built This
 
-When hardware volume rockers wear out or stop responding on older Android devices (like a well-used Redmi Note 10 Pro), adjusting media or ring volume becomes annoying because you constantly have to swipe down the notification shade. **Volume Edge Shortcut** solves this with zero bloat, minimal battery footprint, and instant access from any screen.
+When hardware volume rockers wear out or stop responding on older Android devices, adjusting media or ring volume becomes annoying because you constantly have to swipe down the notification shade. **Volume Edge Shortcut** solves this with zero bloat, minimal battery footprint, and instant access from any screen.
 
 ---
 
