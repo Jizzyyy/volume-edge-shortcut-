@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Volume Edge</string>
+    <string name="notification_channel_name">Volume Shortcut Service</string>
+    <string name="notification_title">Volume Edge Aktif</string>
+    <string name="notification_text">Ketuk garis di tepi layar untuk mengatur volume.</string>
+    <string name="action_stop">Nonaktifkan</string>
+</resources>
